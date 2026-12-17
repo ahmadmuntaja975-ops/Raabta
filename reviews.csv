@@ -1,0 +1,361 @@
+family,split,topic,form,text
+D01,validation,Delivery,original,parcel abhi tak nahi mila
+D01,validation,Delivery,alternate,parsal abi tk nai milaa
+D01,validation,Delivery,noisy,prcl abhe takk nhi mla
+D02,train,Delivery,original,rider ne ghar ka rasta nahi poocha
+D02,train,Delivery,alternate,raidar ne gher kaa rasta nai poocha
+D02,train,Delivery,noisy,ridr ne ghr k rasta nhi poocha
+D03,train,Delivery,original,delivery time pe hui bohat acha laga
+D03,train,Delivery,alternate,delivry time pay hui bohut achha laga
+D03,train,Delivery,noisy,dlvry time py hui bht a6a laga
+D04,test,Delivery,original,tracking number kaam nahi kar raha
+D04,test,Delivery,alternate,traking number kaammm nai ker rha
+D04,test,Delivery,noisy,trkng number kaammmmmm nhi kr rhaa
+D05,validation,Delivery,original,courier walay gate se laut gaye
+D05,validation,Delivery,alternate,curier walay gate say laut gaye
+D05,validation,Delivery,noisy,corier walay gate sy laut gaye
+D06,train,Delivery,original,mera order do din late aya
+D06,train,Delivery,alternate,meraa ordar doh dinn lait aya
+D06,train,Delivery,noisy,mra ordr 2 dn l8 aya
+D07,train,Delivery,original,parcel ghalat address par bhej diya
+D07,train,Delivery,alternate,parsal ghalat address per bhaij diya
+D07,train,Delivery,noisy,prcl ghalat address pr bhj diya
+D08,train,Delivery,original,rider ka phone band hai
+D08,train,Delivery,alternate,raidar kaa fone bund hay
+D08,train,Delivery,noisy,ridr k fon bnd hy
+D09,train,Delivery,original,dispatch kab hoga mera samaan
+D09,train,Delivery,alternate,dispatch kab hoga meraa samaan
+D09,train,Delivery,noisy,dispatch kab hoga mra samaan
+D10,train,Delivery,original,aaj delivery ka wada tha kahan hai
+D10,train,Delivery,alternate,aaj delivry kaa waada thaa kahan hay
+D10,train,Delivery,noisy,aaj dlvry k wda th kahan hy
+D11,train,Delivery,original,tracking mein delivered hai mila kuch nahi
+D11,train,Delivery,alternate,traking main delivered hay milaa kucch nai
+D11,train,Delivery,noisy,trkng mn delivered hy mla kch nhi
+D12,test,Delivery,original,parcel jaldi mil gaya shukriya
+D12,test,Delivery,alternate,parsal jaldy mil gya shukriya
+D12,test,Delivery,noisy,prcl jldi mil gyaa shukriya
+D13,test,Delivery,original,address change karna hai bhejne se pehle
+D13,test,Delivery,alternate,address change karna hay bhejne say pehle
+D13,test,Delivery,noisy,address change karna hy bhejne sy pehle
+D14,validation,Delivery,original,courier ki speed achi thi
+D14,validation,Delivery,alternate,curier kee speed achhi thi
+D14,validation,Delivery,noisy,corier kiii speed a6i thi
+D15,train,Delivery,original,order abhi tak raste mein hai kya
+D15,train,Delivery,alternate,ordar abi tk raste main hay kya
+D15,train,Delivery,noisy,ordr abhe takk raste mn hy kya
+D16,test,Delivery,original,delivery ki date bar bar badal rahi hai
+D16,test,Delivery,alternate,delivry kee date bar bar badal rahi hay
+D16,test,Delivery,noisy,dlvry kiii date bar bar badal rahi hy
+D17,train,Delivery,original,rider ne parcel padosi ko de diya
+D17,train,Delivery,alternate,raidar ne parsal padosi koo de diya
+D17,train,Delivery,noisy,ridr ne prcl padosi kooo de diya
+D18,train,Delivery,original,package bheja bhi hai ya nahi
+D18,train,Delivery,alternate,package bheja bhee hay ya nai
+D18,train,Delivery,noisy,package bheja b hy ya nhi
+D19,validation,Delivery,original,kal se tracking update nahi hui
+D19,validation,Delivery,alternate,kal say traking update nai hui
+D19,validation,Delivery,noisy,kal sy trkng update nhi hui
+D20,train,Delivery,original,samaan pohanchne mein hafta lag gaya
+D20,train,Delivery,alternate,samaan pohanchne main hafta lag gya
+D20,train,Delivery,noisy,samaan pohanchne mn hafta lag gyaa
+D21,train,Delivery,original,payment ho gayi ab parcel kab ayega
+D21,train,Delivery,alternate,paymnt ho gayi ab parsal kab ayega
+D21,train,Delivery,noisy,pymnt ho gayi ab prcl kab ayega
+D22,test,Delivery,original,support ne kaha tha aaj ghar aa jayega
+D22,test,Delivery,alternate,suport ne kahaa thaa aaj gher aa jayega
+D22,test,Delivery,noisy,sprt ne kha th aaj ghr aa jayega
+D23,train,Delivery,original,box acha tha lekin delivery late thi
+D23,train,Delivery,alternate,boks achha thaa lekin delivry lait thi
+D23,train,Delivery,noisy,bx a6a th lekin dlvry l8 thi
+D24,test,Delivery,original,do dafa ghar pe koi nahi aya
+D24,test,Delivery,alternate,doh dafa gher pay koi nai aya
+D24,test,Delivery,noisy,2 dafa ghr py koi nhi aya
+D25,train,Delivery,original,mera packet kis shehar mein hai
+D25,train,Delivery,alternate,meraa packet kis shehar main hay
+D25,train,Delivery,noisy,mra packet kis shehar mn hy
+D26,train,Delivery,original,rider ko location bheji phir bhi nahi aya
+D26,train,Delivery,alternate,raidar koo location bheji phir bhee nai aya
+D26,train,Delivery,noisy,ridr kooo location bheji phir b nhi aya
+D27,test,Delivery,original,replacement abhi tak dispatch nahi hua
+D27,test,Delivery,alternate,replacement abi tk dispatch nai howa
+D27,test,Delivery,noisy,replacement abhe takk dispatch nhi hwa
+D28,train,Delivery,original,order ki tracking link bhej do
+D28,train,Delivery,alternate,ordar kee traking link bhaij doh
+D28,train,Delivery,noisy,ordr kiii trkng link bhj 2
+D29,train,Delivery,original,jaldi bhejo gift dena hai
+D29,train,Delivery,alternate,jaldy bhejo gift dena hay
+D29,train,Delivery,noisy,jldi bhejo gift dena hy
+D30,validation,Delivery,original,courier ne bina aaye failed likh diya
+D30,validation,Delivery,alternate,curier ne bina aaye failed likh diya
+D30,validation,Delivery,noisy,corier ne bina aaye failed likh diya
+P01,train,Product,original,quality bohat achi hai
+P01,train,Product,alternate,qualty bohut achhi hay
+P01,train,Product,noisy,qlty bht a6i hy
+P02,test,Product,original,kapra pehli dhulai mein kharab ho gaya
+P02,test,Product,alternate,kaprha pehli dhulai main kharaab ho gya
+P02,test,Product,noisy,kpra pehli dhulai mn khrb ho gyaa
+P03,train,Product,original,shirt ka rang tasveer jaisa nahi
+P03,train,Product,alternate,shirt kaa rung tasveer jaisa nai
+P03,train,Product,noisy,shirt k rng tasveer jaisa nhi
+P04,train,Product,original,box mein charger toota hua tha
+P04,train,Product,alternate,boks main charger toota howa thaa
+P04,train,Product,noisy,bx mn charger toota hwa th
+P05,train,Product,original,size chota nikla hai
+P05,train,Product,alternate,saiz chota nikla hay
+P05,train,Product,noisy,siz chota nikla hy
+P06,validation,Product,original,phone ki battery jaldi khatam hoti hai
+P06,validation,Product,alternate,fone kee battery jaldy khatam hoti hay
+P06,validation,Product,noisy,fon kiii battery jldi khatam hoti hy
+P07,train,Product,original,product bilkul original hai
+P07,train,Product,alternate,prodct bilkul original hay
+P07,train,Product,noisy,prdkt bilkul original hy
+P08,train,Product,original,silai bohat kharab hai yaar
+P08,train,Product,alternate,silai bohut kharaab hay yaar
+P08,train,Product,noisy,silai bht khrb hy yaar
+P09,test,Product,original,jootay ka sole utar gaya
+P09,test,Product,alternate,jootay kaa sole utar gya
+P09,test,Product,noisy,jootay k sole utar gyaa
+P10,validation,Product,original,camera acha hai par awaaz kam hai
+P10,validation,Product,alternate,camera achha hay per awaaz kum hay
+P10,validation,Product,noisy,camera a6a hy pr awaaz kmm hy
+P11,train,Product,original,kapra naram aur halka hai
+P11,train,Product,alternate,kaprha naram or halka hay
+P11,train,Product,noisy,kpra naram aurrr halka hy
+P12,train,Product,original,quality paison ke hisab se buri hai
+P12,train,Product,alternate,qualty paison ke hisab say buri hay
+P12,train,Product,noisy,qlty paison ke hisab sy buri hy
+P13,test,Product,original,screen pe scratch hai
+P13,test,Product,alternate,screen pay scratch hay
+P13,test,Product,noisy,screen py scratch hy
+P14,train,Product,original,bottle ka dhakkan band nahi hota
+P14,train,Product,alternate,bottle kaa dhakkan bund nai hota
+P14,train,Product,noisy,bottle k dhakkan bnd nhi hota
+P15,test,Product,original,shirt ka size bilkul theek hai
+P15,test,Product,alternate,shirt kaa saiz bilkul thik hay
+P15,test,Product,noisy,shirt k siz bilkul thk hy
+P16,train,Product,original,product ki finishing achi nahi lagi
+P16,train,Product,alternate,prodct kee finishing achhi nai lagi
+P16,train,Product,noisy,prdkt kiii finishing a6i nhi lagi
+P17,train,Product,original,parcel khola to cup toota tha
+P17,train,Product,alternate,parsal khola to cup toota thaa
+P17,train,Product,noisy,prcl khola to cup toota th
+P18,validation,Product,original,charger garam ho raha hai
+P18,validation,Product,alternate,charger garam ho rha hay
+P18,validation,Product,noisy,charger garam ho rhaa hy
+P19,train,Product,original,rang aik din mein utar gaya
+P19,train,Product,alternate,rung ek dinn main utar gya
+P19,train,Product,noisy,rng 1 dn mn utar gyaa
+P20,train,Product,original,earphones mein awaaz nahi aa rahi
+P20,train,Product,alternate,earphones main awaaz nai aa rahi
+P20,train,Product,noisy,earphones mn awaaz nhi aa rahi
+P21,test,Product,original,delivery jaldi hui magar phone kharab hai
+P21,test,Product,alternate,delivry jaldy hui magar fone kharaab hay
+P21,test,Product,noisy,dlvry jldi hui magar fon khrb hy
+P22,train,Product,original,box mein aik piece kam tha
+P22,train,Product,alternate,boks main ek piece kum thaa
+P22,train,Product,noisy,bx mn 1 piece kmm th
+P23,train,Product,original,tasveer mein kuch aur tha mila kuch aur
+P23,train,Product,alternate,tasveer main kucch or thaa milaa kucch or
+P23,train,Product,noisy,tasveer mn kch aurrr th mla kch aurrr
+P24,validation,Product,original,itne paise diye phir bhi nakli nikla
+P24,validation,Product,alternate,itne paisay diye phir bhee nakli nikla
+P24,validation,Product,noisy,itne pse diye phir b nakli nikla
+P25,train,Product,original,button kaam nahi kar raha
+P25,train,Product,alternate,button kaammm nai ker rha
+P25,train,Product,noisy,button kaammmmmm nhi kr rhaa
+P26,test,Product,original,jacket ki zip atak rahi hai
+P26,test,Product,alternate,jacket kee zip atak rahi hay
+P26,test,Product,noisy,jacket kiii zip atak rahi hy
+P27,train,Product,original,product acha tha doosri baar bhi liya
+P27,train,Product,alternate,prodct achha thaa doosri baar bhee lia
+P27,train,Product,noisy,prdkt a6a th doosri baar b lya
+P28,test,Product,original,order mein neela manga tha kala mila
+P28,test,Product,alternate,ordar main neela manga thaa kala milaa
+P28,test,Product,noisy,ordr mn neela manga th kala mla
+P29,train,Product,original,bag ki stitching khul gayi
+P29,train,Product,alternate,bag kee stitching khul gayi
+P29,train,Product,noisy,bag kiii stitching khul gayi
+P30,validation,Product,original,yeh ghari do din bhi nahi chali
+P30,validation,Product,alternate,yeh ghari doh dinn bhee nai chali
+P30,validation,Product,noisy,yeh ghari 2 dn b nhi chali
+B01,train,Billing,original,payment do baar kat gayi
+B01,train,Billing,alternate,paymnt doh baar kat gayi
+B01,train,Billing,noisy,pymnt 2 baar kat gayi
+B02,train,Billing,original,refund abhi tak nahi mila
+B02,train,Billing,alternate,refnd abi tk nai milaa
+B02,train,Billing,noisy,rfnd abhe takk nhi mla
+B03,test,Billing,original,card se paise kat gaye order fail hai
+B03,test,Billing,alternate,kard say paisay kat gaye ordar fail hay
+B03,test,Billing,noisy,crd sy pse kat gaye ordr fail hy
+B04,validation,Billing,original,bill mein extra charge laga hai
+B04,validation,Billing,alternate,bil main extra charge laga hay
+B04,validation,Billing,noisy,billl mn extra charge laga hy
+B05,train,Billing,original,wallet ka balance kam ho gaya
+B05,train,Billing,alternate,wallet kaa balance kum ho gya
+B05,train,Billing,noisy,wallet k balance kmm ho gyaa
+B06,train,Billing,original,cash diya phir bhi unpaid aa raha hai
+B06,train,Billing,alternate,cash diya phir bhee unpaid aa rha hay
+B06,train,Billing,noisy,cash diya phir b unpaid aa rhaa hy
+B07,train,Billing,original,paise wapas kab milenge
+B07,train,Billing,alternate,paisay wapas kab milenge
+B07,train,Billing,noisy,pse wapas kab milenge
+B08,train,Billing,original,invoice email nahi hui
+B08,train,Billing,alternate,invois email nai hui
+B08,train,Billing,noisy,invce email nhi hui
+B09,test,Billing,original,bank se payment reject ho rahi hai
+B09,test,Billing,alternate,bank say paymnt reject ho rahi hay
+B09,test,Billing,noisy,bank sy pymnt reject ho rahi hy
+B10,test,Billing,original,discount code bill pe nahi laga
+B10,test,Billing,alternate,discount code bil pay nai laga
+B10,test,Billing,noisy,discount code billl py nhi laga
+B11,test,Billing,original,refund ki raqam ghalat hai
+B11,test,Billing,alternate,refnd kee raqam ghalat hay
+B11,test,Billing,noisy,rfnd kiii raqam ghalat hy
+B12,train,Billing,original,card accept nahi ho raha
+B12,train,Billing,alternate,kard accept nai ho rha
+B12,train,Billing,noisy,crd accept nhi ho rhaa
+B13,train,Billing,original,delivery ka charge zyada liya
+B13,train,Billing,alternate,delivry kaa charge zyada lia
+B13,train,Billing,noisy,dlvry k charge zyada lya
+B14,train,Billing,original,payment successful hai receipt nahi mili
+B14,train,Billing,alternate,paymnt successful hay receipt nai mili
+B14,train,Billing,noisy,pymnt successful hy receipt nhi mili
+B15,train,Billing,original,paisa account mein wapas aa gaya
+B15,train,Billing,alternate,paisa account main wapas aa gya
+B15,train,Billing,noisy,paisa account mn wapas aa gyaa
+B16,train,Billing,original,rider ne extra paise maange
+B16,train,Billing,alternate,raidar ne extra paisay maange
+B16,train,Billing,noisy,ridr ne extra pse maange
+B17,train,Billing,original,wallet mein refund bhej do
+B17,train,Billing,alternate,wallet main refnd bhaij doh
+B17,train,Billing,noisy,wallet mn rfnd bhj 2
+B18,test,Billing,original,online payment ka option nahi chal raha
+B18,test,Billing,alternate,online paymnt kaa option nai chal rha
+B18,test,Billing,noisy,online pymnt k option nhi chal rhaa
+B19,test,Billing,original,bill pe tax do dafa laga
+B19,test,Billing,alternate,bil pay tax doh dafa laga
+B19,test,Billing,noisy,billl py tax 2 dafa laga
+B20,train,Billing,original,mere paise kahan gaye
+B20,train,Billing,alternate,mere paisay kahan gaye
+B20,train,Billing,noisy,mere pse kahan gaye
+B21,train,Billing,original,order cancel hua lekin raqam nahi aayi
+B21,train,Billing,alternate,ordar cancel howa lekin raqam nai aayi
+B21,train,Billing,noisy,ordr cancel hwa lekin raqam nhi aayi
+B22,train,Billing,original,support ne kaha tha refund aaj milega
+B22,train,Billing,alternate,suport ne kahaa thaa refnd aaj milega
+B22,train,Billing,noisy,sprt ne kha th rfnd aaj milega
+B23,train,Billing,original,parcel mil gaya invoice kahan hai
+B23,train,Billing,alternate,parsal mil gya invois kahan hay
+B23,train,Billing,noisy,prcl mil gyaa invce kahan hy
+B24,validation,Billing,original,checkout par total badal gaya
+B24,validation,Billing,alternate,checkout per total badal gya
+B24,validation,Billing,noisy,checkout pr total badal gyaa
+B25,train,Billing,original,product acha hai magar bill ghalat hai
+B25,train,Billing,alternate,prodct achha hay magar bil ghalat hay
+B25,train,Billing,noisy,prdkt a6a hy magar billl ghalat hy
+B26,validation,Billing,original,cashback abhi tak pending hai
+B26,validation,Billing,alternate,cashback abi tk pending hay
+B26,validation,Billing,noisy,cashback abhe takk pending hy
+B27,train,Billing,original,card pe aik aur transaction aa gayi
+B27,train,Billing,alternate,kard pay ek or transaction aa gayi
+B27,train,Billing,noisy,crd py 1 aurrr transaction aa gayi
+B28,validation,Billing,original,return kar diya ab paise wapas karo
+B28,validation,Billing,alternate,return ker diya ab paisay wapas karo
+B28,validation,Billing,noisy,return kr diya ab pse wapas karo
+B29,validation,Billing,original,coupon lagaya tha phir bhi poori qeemat li
+B29,validation,Billing,alternate,coupon lagaya thaa phir bhee poori qeemat li
+B29,validation,Billing,noisy,coupon lagaya th phir b poori qeemat li
+B30,test,Billing,original,bank keh raha hai paisa aap ke paas hai
+B30,test,Billing,alternate,bank keh rha hay paisa aap ke pas hay
+B30,test,Billing,noisy,bank keh rhaa hy paisa aap ke pss hy
+S01,test,Support,original,support ka reply nahi aya
+S01,test,Support,alternate,suport kaa replai nai aya
+S01,test,Support,noisy,sprt k rply nhi aya
+S02,test,Support,original,agent ne badtameezi ki
+S02,test,Support,alternate,agnt ne badtameezi kee
+S02,test,Support,noisy,ajent ne badtameezi kiii
+S03,train,Support,original,helpline pe koi phone nahi uthata
+S03,train,Support,alternate,helpline pay koi fone nai uthata
+S03,train,Support,noisy,helpline py koi fon nhi uthata
+S04,train,Support,original,chat par bohat acha jawab mila
+S04,train,Support,alternate,chatt per bohut achha javaab milaa
+S04,train,Support,noisy,cht pr bht a6a jwb mla
+S05,train,Support,original,customer care ne masla hal kar diya
+S05,train,Support,alternate,customer care ne masla hal ker diya
+S05,train,Support,noisy,customer care ne masla hal kr diya
+S06,train,Support,original,call beech mein kaat di
+S06,train,Support,alternate,kaal beech main kaat dee
+S06,train,Support,noisy,cll beech mn kaat dii
+S07,train,Support,original,complaint ka jawab kab doge
+S07,train,Support,alternate,complain kaa javaab kab doge
+S07,train,Support,noisy,complnt k jwb kab doge
+S08,train,Support,original,staff ka rawayya acha nahi tha
+S08,train,Support,alternate,staff kaa rawayya achha nai thaa
+S08,train,Support,noisy,staff k rawayya a6a nhi th
+S09,validation,Support,original,support team bohat helpful thi
+S09,validation,Support,alternate,suport team bohut helpful thi
+S09,validation,Support,noisy,sprt team bht helpful thi
+S10,train,Support,original,agent ne baat nahi suni
+S10,train,Support,alternate,agnt ne bat nai suni
+S10,train,Support,noisy,ajent ne bt nhi suni
+S11,test,Support,original,email ka reply teen din baad aya
+S11,test,Support,alternate,email kaa replai teen dinn baad aya
+S11,test,Support,noisy,email k rply teen dn baad aya
+S12,train,Support,original,chat wala banda rude tha
+S12,train,Support,alternate,chatt wala banda rude thaa
+S12,train,Support,noisy,cht wala banda rude th
+S13,train,Support,original,meri ticket band kyun kar di
+S13,train,Support,alternate,meri ticket bund kyun ker dee
+S13,train,Support,noisy,meri ticket bnd kyun kr dii
+S14,test,Support,original,helpline pe wait karwa rahe hain
+S14,test,Support,alternate,helpline pay wait karwa rahe hain
+S14,test,Support,noisy,helpline py wait karwa rahe hain
+S15,train,Support,original,kisi insaan se baat karwa do
+S15,train,Support,alternate,kisi insaan say bat karwa doh
+S15,train,Support,noisy,kisi insaan sy bt karwa 2
+S16,test,Support,original,customer care ka number chahiye
+S16,test,Support,alternate,customer care kaa number chahiye
+S16,test,Support,noisy,customer care k number chahiye
+S17,test,Support,original,call back ka wada poora nahi hua
+S17,test,Support,alternate,kaal back kaa waada poora nai howa
+S17,test,Support,noisy,cll back k wda poora nhi hwa
+S18,validation,Support,original,complaint abhi tak pending hai
+S18,validation,Support,alternate,complain abi tk pending hay
+S18,validation,Support,noisy,complnt abhe takk pending hy
+S19,test,Support,original,staff ne foran madad ki
+S19,test,Support,alternate,staff ne foran madad kee
+S19,test,Support,noisy,staff ne foran madad kiii
+S20,train,Support,original,message dekh ke bhi jawab nahi diya
+S20,train,Support,alternate,message dekh ke bhee javaab nai diya
+S20,train,Support,noisy,message dekh ke b jwb nhi diya
+S21,train,Support,original,refund mil gaya magar agent rude tha
+S21,train,Support,alternate,refnd mil gya magar agnt rude thaa
+S21,train,Support,noisy,rfnd mil gyaa magar ajent rude th
+S22,validation,Support,original,parcel ka poocha to chat band kar di
+S22,validation,Support,alternate,parsal kaa poocha to chatt bund ker dee
+S22,validation,Support,noisy,prcl k poocha to cht bnd kr dii
+S23,train,Support,original,phone pe bohat tameez se samjhaya
+S23,train,Support,alternate,fone pay bohut tameez say samjhaya
+S23,train,Support,noisy,fon py bht tameez sy samjhaya
+S24,train,Support,original,har baar naya banda baat karta hai
+S24,train,Support,alternate,har baar naya banda bat karta hay
+S24,train,Support,noisy,har baar naya banda bt karta hy
+S25,validation,Support,original,masla bataya magar koi sunta nahi
+S25,validation,Support,alternate,masla bataya magar koi sunta nai
+S25,validation,Support,noisy,masla bataya magar koi sunta nhi
+S26,validation,Support,original,support se rabta karna mushkil hai
+S26,validation,Support,alternate,suport say rabta karna mushkil hay
+S26,validation,Support,noisy,sprt sy rabta karna mushkil hy
+S27,train,Support,original,ticket par bas automatic reply aya
+S27,train,Support,alternate,ticket per bas automatic replai aya
+S27,train,Support,noisy,ticket pr bas automatic rply aya
+S28,train,Support,original,product acha hai service walay badtameez hain
+S28,train,Support,alternate,prodct achha hay service walay badtameez hain
+S28,train,Support,noisy,prdkt a6a hy service walay badtameez hain
+S29,train,Support,original,do ghante se line pe hoon
+S29,train,Support,alternate,doh ghante say line pay hoon
+S29,train,Support,noisy,2 ghante sy line py hoon
+S30,train,Support,original,rider ki complaint pe koi response nahi aya
+S30,train,Support,alternate,raidar kee complain pay koi response nai aya
+S30,train,Support,noisy,ridr kiii complnt py koi response nhi aya

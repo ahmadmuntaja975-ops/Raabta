@@ -1,0 +1,29 @@
+family,form,text,truth,top_label,decision,nearest_train,nearest_topic,cosine
+D04,original,tracking number kaam nahi kar raha,Delivery,Product,REVIEW,button kaam nahi kar raha,Product,0.5531
+D04,alternate,traking number kaammm nai ker rha,Delivery,Product,REVIEW,button kaammm nai ker rha,Product,0.638
+D04,noisy,trkng number kaammmmmm nhi kr rhaa,Delivery,Product,Product,button kaammm nai ker rha,Product,0.5765
+D12,noisy,prcl jldi mil gyaa shukriya,Delivery,Billing,REVIEW,parsal mil gya invois kahan hay,Billing,0.2581
+D16,noisy,dlvry kiii date bar bar badal rahi hy,Delivery,Product,REVIEW,earphones mein awaaz nahi aa rahi,Product,0.2279
+D22,original,support ne kaha tha aaj ghar aa jayega,Delivery,Billing,REVIEW,support ne kaha tha refund aaj milega,Billing,0.6721
+D22,alternate,suport ne kahaa thaa aaj gher aa jayega,Delivery,Billing,REVIEW,suport ne kahaa thaa refnd aaj milega,Billing,0.6816
+D24,original,do dafa ghar pe koi nahi aya,Delivery,Support,Support,rider ki complaint pe koi response nahi aya,Support,0.3447
+D24,alternate,doh dafa gher pay koi nai aya,Delivery,Support,REVIEW,raidar ne gher kaa rasta nai poocha,Delivery,0.3221
+D24,noisy,2 dafa ghr py koi nhi aya,Delivery,Support,Support,rider ki complaint pe koi response nahi aya,Support,0.3401
+P13,original,screen pe scratch hai,Product,Delivery,REVIEW,dispatch kab hoga mera samaan,Delivery,0.259
+P13,alternate,screen pay scratch hay,Product,Delivery,REVIEW,dispatch kab hoga mera samaan,Delivery,0.2431
+P13,noisy,screen py scratch hy,Product,Delivery,REVIEW,dispatch kab hoga mera samaan,Delivery,0.3379
+P21,original,delivery jaldi hui magar phone kharab hai,Product,Delivery,Delivery,delivery time pe hui bohat acha laga,Delivery,0.3413
+P21,alternate,delivry jaldy hui magar fone kharaab hay,Product,Delivery,Delivery,silai bohut kharaab hay yaar,Product,0.3583
+P21,noisy,dlvry jldi hui magar fon khrb hy,Product,Billing,REVIEW,refnd mil gya magar agnt rude thaa,Support,0.2732
+P26,original,jacket ki zip atak rahi hai,Product,Delivery,REVIEW,mera packet kis shehar mein hai,Delivery,0.3079
+P26,noisy,jacket kiii zip atak rahi hy,Product,Support,REVIEW,mera packet kis shehar mein hai,Delivery,0.2679
+P28,original,order mein neela manga tha kala mila,Product,Delivery,REVIEW,order abhi tak raste mein hai kya,Delivery,0.3697
+P28,alternate,ordar main neela manga thaa kala milaa,Product,Delivery,REVIEW,tasveer main kucch or thaa milaa kucch or,Product,0.3709
+P28,noisy,ordr mn neela manga th kala mla,Product,Delivery,REVIEW,chat wala banda rude tha,Support,0.1877
+B18,noisy,online pymnt k option nhi chal rhaa,Billing,Support,REVIEW,paymnt doh baar kat gayi,Billing,0.1958
+B19,noisy,billl py tax 2 dafa laga,Billing,Delivery,REVIEW,product acha hai magar bill ghalat hai,Billing,0.2813
+S01,original,support ka reply nahi aya,Support,Billing,REVIEW,support ne kaha tha refund aaj milega,Billing,0.427
+S11,noisy,email k rply teen dn baad aya,Support,Billing,REVIEW,invois email nai hui,Billing,0.4479
+S17,original,call back ka wada poora nahi hua,Support,Billing,REVIEW,call beech mein kaat di,Support,0.2907
+S17,alternate,kaal back kaa waada poora nai howa,Support,Delivery,REVIEW,aaj delivry kaa waada thaa kahan hay,Delivery,0.3831
+S17,noisy,cll back k wda poora nhi hwa,Support,Delivery,REVIEW,rider ne ghar ka rasta nahi poocha,Delivery,0.1762

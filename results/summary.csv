@@ -1,0 +1,16 @@
+slice,method,total,routed,correct,wrong,reviewed,coverage,accuracy,macro_f1
+all,majority,84,84,21,63,0,1.0,0.25,0.1
+all,logistic,84,84,56,28,0,1.0,0.6667,0.6605
+all,selective,84,38,33,5,46,0.4524,0.8684,0.858
+original,majority,28,28,7,21,0,1.0,0.25,0.1
+original,logistic,28,28,19,9,0,1.0,0.6786,0.6679
+original,selective,28,14,12,2,14,0.5,0.8571,0.8532
+misspelled,majority,56,56,14,42,0,1.0,0.25,0.1
+misspelled,logistic,56,56,37,19,0,1.0,0.6607,0.6562
+misspelled,selective,56,24,21,3,32,0.4286,0.875,0.8603
+alternate,majority,28,28,7,21,0,1.0,0.25,0.1
+alternate,logistic,28,28,21,7,0,1.0,0.75,0.7476
+alternate,selective,28,13,12,1,15,0.4643,0.9231,0.9143
+noisy,majority,28,28,7,21,0,1.0,0.25,0.1
+noisy,logistic,28,28,16,12,0,1.0,0.5714,0.5655
+noisy,selective,28,11,9,2,17,0.3929,0.8182,0.7972

@@ -1,0 +1,85 @@
+family,form,text,truth,baseline,top_label,score,decision
+D04,original,tracking number kaam nahi kar raha,Delivery,Billing,Product,0.353925,REVIEW
+D04,alternate,traking number kaammm nai ker rha,Delivery,Billing,Product,0.425007,REVIEW
+D04,noisy,trkng number kaammmmmm nhi kr rhaa,Delivery,Billing,Product,0.583795,Product
+D12,original,parcel jaldi mil gaya shukriya,Delivery,Billing,Delivery,0.428982,REVIEW
+D12,alternate,parsal jaldy mil gya shukriya,Delivery,Billing,Delivery,0.448236,REVIEW
+D12,noisy,prcl jldi mil gyaa shukriya,Delivery,Billing,Billing,0.390435,REVIEW
+D13,original,address change karna hai bhejne se pehle,Delivery,Billing,Delivery,0.576185,Delivery
+D13,alternate,address change karna hay bhejne say pehle,Delivery,Billing,Delivery,0.548293,Delivery
+D13,noisy,address change karna hy bhejne sy pehle,Delivery,Billing,Delivery,0.566613,Delivery
+D16,original,delivery ki date bar bar badal rahi hai,Delivery,Billing,Delivery,0.757359,Delivery
+D16,alternate,delivry kee date bar bar badal rahi hay,Delivery,Billing,Delivery,0.678434,Delivery
+D16,noisy,dlvry kiii date bar bar badal rahi hy,Delivery,Billing,Product,0.308847,REVIEW
+D22,original,support ne kaha tha aaj ghar aa jayega,Delivery,Billing,Billing,0.425276,REVIEW
+D22,alternate,suport ne kahaa thaa aaj gher aa jayega,Delivery,Billing,Billing,0.35802,REVIEW
+D22,noisy,sprt ne kha th aaj ghr aa jayega,Delivery,Billing,Delivery,0.488758,REVIEW
+D24,original,do dafa ghar pe koi nahi aya,Delivery,Billing,Support,0.558571,Support
+D24,alternate,doh dafa gher pay koi nai aya,Delivery,Billing,Support,0.497697,REVIEW
+D24,noisy,2 dafa ghr py koi nhi aya,Delivery,Billing,Support,0.623728,Support
+D27,original,replacement abhi tak dispatch nahi hua,Delivery,Billing,Delivery,0.346066,REVIEW
+D27,alternate,replacement abi tk dispatch nai howa,Delivery,Billing,Delivery,0.331899,REVIEW
+D27,noisy,replacement abhe takk dispatch nhi hwa,Delivery,Billing,Delivery,0.409764,REVIEW
+P02,original,kapra pehli dhulai mein kharab ho gaya,Product,Billing,Product,0.666743,Product
+P02,alternate,kaprha pehli dhulai main kharaab ho gya,Product,Billing,Product,0.687856,Product
+P02,noisy,kpra pehli dhulai mn khrb ho gyaa,Product,Billing,Product,0.399429,REVIEW
+P09,original,jootay ka sole utar gaya,Product,Billing,Product,0.618615,Product
+P09,alternate,jootay kaa sole utar gya,Product,Billing,Product,0.632974,Product
+P09,noisy,jootay k sole utar gyaa,Product,Billing,Product,0.727783,Product
+P13,original,screen pe scratch hai,Product,Billing,Delivery,0.400713,REVIEW
+P13,alternate,screen pay scratch hay,Product,Billing,Delivery,0.398708,REVIEW
+P13,noisy,screen py scratch hy,Product,Billing,Delivery,0.330297,REVIEW
+P15,original,shirt ka size bilkul theek hai,Product,Billing,Product,0.719049,Product
+P15,alternate,shirt kaa saiz bilkul thik hay,Product,Billing,Product,0.672629,Product
+P15,noisy,shirt k siz bilkul thk hy,Product,Billing,Product,0.719074,Product
+P21,original,delivery jaldi hui magar phone kharab hai,Product,Billing,Delivery,0.690863,Delivery
+P21,alternate,delivry jaldy hui magar fone kharaab hay,Product,Billing,Delivery,0.640014,Delivery
+P21,noisy,dlvry jldi hui magar fon khrb hy,Product,Billing,Billing,0.366394,REVIEW
+P26,original,jacket ki zip atak rahi hai,Product,Billing,Delivery,0.322151,REVIEW
+P26,alternate,jacket kee zip atak rahi hay,Product,Billing,Product,0.316744,REVIEW
+P26,noisy,jacket kiii zip atak rahi hy,Product,Billing,Support,0.281634,REVIEW
+P28,original,order mein neela manga tha kala mila,Product,Billing,Delivery,0.398699,REVIEW
+P28,alternate,ordar main neela manga thaa kala milaa,Product,Billing,Delivery,0.369238,REVIEW
+P28,noisy,ordr mn neela manga th kala mla,Product,Billing,Delivery,0.286538,REVIEW
+B03,original,card se paise kat gaye order fail hai,Billing,Billing,Billing,0.830746,Billing
+B03,alternate,kard say paisay kat gaye ordar fail hay,Billing,Billing,Billing,0.808256,Billing
+B03,noisy,crd sy pse kat gaye ordr fail hy,Billing,Billing,Billing,0.710544,Billing
+B09,original,bank se payment reject ho rahi hai,Billing,Billing,Billing,0.425794,REVIEW
+B09,alternate,bank say paymnt reject ho rahi hay,Billing,Billing,Billing,0.419356,REVIEW
+B09,noisy,bank sy pymnt reject ho rahi hy,Billing,Billing,Billing,0.339309,REVIEW
+B10,original,discount code bill pe nahi laga,Billing,Billing,Billing,0.413548,REVIEW
+B10,alternate,discount code bil pay nai laga,Billing,Billing,Billing,0.416065,REVIEW
+B10,noisy,discount code billl py nhi laga,Billing,Billing,Billing,0.38123,REVIEW
+B11,original,refund ki raqam ghalat hai,Billing,Billing,Billing,0.826333,Billing
+B11,alternate,refnd kee raqam ghalat hay,Billing,Billing,Billing,0.794084,Billing
+B11,noisy,rfnd kiii raqam ghalat hy,Billing,Billing,Billing,0.746859,Billing
+B18,original,online payment ka option nahi chal raha,Billing,Billing,Billing,0.489806,REVIEW
+B18,alternate,online paymnt kaa option nai chal rha,Billing,Billing,Billing,0.462246,REVIEW
+B18,noisy,online pymnt k option nhi chal rhaa,Billing,Billing,Support,0.34995,REVIEW
+B19,original,bill pe tax do dafa laga,Billing,Billing,Billing,0.37451,REVIEW
+B19,alternate,bil pay tax doh dafa laga,Billing,Billing,Billing,0.380365,REVIEW
+B19,noisy,billl py tax 2 dafa laga,Billing,Billing,Delivery,0.337242,REVIEW
+B30,original,bank keh raha hai paisa aap ke paas hai,Billing,Billing,Billing,0.552648,Billing
+B30,alternate,bank keh rha hay paisa aap ke pas hay,Billing,Billing,Billing,0.595296,Billing
+B30,noisy,bank keh rhaa hy paisa aap ke pss hy,Billing,Billing,Billing,0.497469,REVIEW
+S01,original,support ka reply nahi aya,Support,Billing,Billing,0.369472,REVIEW
+S01,alternate,suport kaa replai nai aya,Support,Billing,Support,0.37446,REVIEW
+S01,noisy,sprt k rply nhi aya,Support,Billing,Support,0.406899,REVIEW
+S02,original,agent ne badtameezi ki,Support,Billing,Support,0.868669,Support
+S02,alternate,agnt ne badtameezi kee,Support,Billing,Support,0.864433,Support
+S02,noisy,ajent ne badtameezi kiii,Support,Billing,Support,0.807265,Support
+S11,original,email ka reply teen din baad aya,Support,Billing,Support,0.361157,REVIEW
+S11,alternate,email kaa replai teen dinn baad aya,Support,Billing,Support,0.369647,REVIEW
+S11,noisy,email k rply teen dn baad aya,Support,Billing,Billing,0.374902,REVIEW
+S14,original,helpline pe wait karwa rahe hain,Support,Billing,Support,0.757578,Support
+S14,alternate,helpline pay wait karwa rahe hain,Support,Billing,Support,0.74217,Support
+S14,noisy,helpline py wait karwa rahe hain,Support,Billing,Support,0.726727,Support
+S16,original,customer care ka number chahiye,Support,Billing,Support,0.682836,Support
+S16,alternate,customer care kaa number chahiye,Support,Billing,Support,0.687034,Support
+S16,noisy,customer care k number chahiye,Support,Billing,Support,0.699092,Support
+S17,original,call back ka wada poora nahi hua,Support,Billing,Billing,0.29958,REVIEW
+S17,alternate,kaal back kaa waada poora nai howa,Support,Billing,Delivery,0.302405,REVIEW
+S17,noisy,cll back k wda poora nhi hwa,Support,Billing,Delivery,0.324989,REVIEW
+S19,original,staff ne foran madad ki,Support,Billing,Support,0.589146,Support
+S19,alternate,staff ne foran madad kee,Support,Billing,Support,0.593073,Support
+S19,noisy,staff ne foran madad kiii,Support,Billing,Support,0.603596,Support
