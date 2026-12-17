@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raabta · Roman Urdu review classifier</title>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="model.js?v=2"></script><script defer src="app.js?v=2"></script>
+</head>
+<body id="top">
+<header><div class="wrap row">
+<a class="logo" href="#top"><svg width="37" height="37" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M4 17v6m8-13v20m8-25v30m8-25v20m8-13v6"/></svg>Raabta</a>
+<nav><a href="#top" class="on">Classifier</a><a href="#evaluation">Evaluation</a><a href="#card">Model card</a></nav>
+<span class="status"><i></i> Runs locally</span></div></header>
+<main class="wrap">
+<section class="hero"><canvas aria-hidden="true"></canvas><div>
+<small>ROMAN URDU &nbsp; / &nbsp; TOPIC CLASSIFICATION</small>
+<h1>Where should this<br><em>review go?</em></h1>
+<p>Find the right support team or flag uncertain reviews for a human.</p></div></section>
+<section class="panel duo" aria-label="Try the classifier">
+<form id="form">
+<div class="row"><label for="review">Customer review</label><button type="button" class="plain" id="clear">Clear</button></div>
+<div class="field"><textarea id="review" maxlength="500" required placeholder="Type a Roman Urdu review…">card se paise kat gaye order fail hai</textarea><span id="count"></span></div>
+<div class="examples"><span>Try</span><button type="button">Original</button><button type="button">Misspelled</button><button type="button">Uncertain</button><button type="button">Mixed</button></div>
+<button class="primary" id="submit">Classify review <span>→</span></button>
+</form>
+<article id="result" aria-live="polite"></article>
+</section>
+<div class="note">Prototype · Suggestions only. An agent should verify each decision.</div>
+<section id="evaluation">
+<small>01 &nbsp; / &nbsp; HELD-OUT TEST</small>
+<div class="row heading"><h2>Model evaluation</h2><select id="slice" aria-label="Test spelling group"><option value="all">All spellings</option><option value="original">Original</option><option value="misspelled">All misspellings</option><option value="alternate">Alternate spelling</option><option value="noisy">Heavy noise</option></select></div>
+<p id="sample"></p><div id="metrics"></div>
+<div class="panel duo report">
+<article><div class="row"><h3>Confusion matrix</h3><select id="method" aria-label="Evaluation method"><option value="logistic">All predictions</option><option value="selective">With review</option><option value="majority">Baseline</option></select></div>
+<p>Rows show actual topics. Columns show predictions.</p><div id="heat"></div></article>
+<article><h3>Per-class performance</h3><p id="scope"></p><div id="classes"></div></article></div>
+<h3 class="gap">Five mistakes worth inspecting</h3><p>These examples stay fixed when you filter the charts. Open one to see the error and try it above.</p>
+<div id="errors"></div>
+</section>
+<section id="card"><small>02 &nbsp; / &nbsp; MODEL CARD</small><h2>When to call a human</h2>
+<div class="panel duo report"><article><h3>Intended use</h3><p>Suggest a queue for short Roman Urdu shopping reviews. This prototype uses character TF-IDF and logistic regression. The model asks for review below a 50% score. A higher score can still be wrong.</p>
+<h3>Human oversight</h3><p>Verify every suggestion. Always escalate payment disputes, unclear messages, multiple complaints and unsupported languages. Those checks require an agent. Never automate refunds or ticket closure.</p></article>
+<article><h3>Training data</h3><p>120 synthetic messages across four balanced topics, each with two spelling variants. The split keeps all forms together. Training uses two forms of 72 messages, validation uses 20 families and testing uses 28.</p>
+<h3>Limits and next steps</h3><p>Short phrases and mixed complaints can mislead the model. Collect de-identified real tickets with diverse spellings, independent labels and unfamiliar topics. Recheck calibration and workload before deployment.</p></article></div>
+<div class="links"><a download href="report.txt">Full report ↓</a><a download href="reviews.csv">Dataset ↓</a><a download href="results/predictions.csv">Predictions ↓</a><a download href="results/summary.csv">Results ↓</a></div>
+</section>
+</main>
+<footer class="wrap row">Ahmad Muntaja Zubair <span>Logic Fast · AI Internship · Variant B</span></footer>
+</body></html>

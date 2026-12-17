@@ -128,3 +128,15 @@ pp, ps = scores(probes)
 write('demo', 'text intended score decision',
       ([s, 'Delivery', round(float(c), 4), p if c >= threshold else 'REVIEW']
        for s, p, c in zip(probes, pp, ps)))
+
+# Portable inference bundle for offline use and GitHub Pages.
+import json
+bundle = dict(terms=vectorizer.get_feature_names_out().tolist(),
+              idf=vectorizer.idf_.tolist(), weights=model[1].coef_.tolist(),
+              bias=model[1].intercept_.tolist(), labels=model.classes_.tolist(),
+              threshold=threshold)
+for report in ['summary', 'per_class', 'confusion', 'predictions']:
+    with (OUT / (report + '.csv')).open(encoding='utf8') as f:
+        bundle[report] = list(csv.DictReader(f))
+(ROOT / 'model.js').write_text('const MODEL = ' + json.dumps(bundle, separators=(',', ':')) + ';\n',
+                               encoding='utf8')

@@ -4,6 +4,12 @@
 
 The classifier suggests a support queue. On 84 held-out texts it routed 38, got 33 right and sent 46 to review. **Five mistakes still passed the confidence check.** Use this prototype to study triage with a human operator. It is too early to route live tickets automatically.
 
+## Interactive classifier
+
+Open index.html after extracting the entire archive. No install or local server is needed for the browser demo. Try Original, Misspelled, Uncertain and Mixed, or type your own message. The Evaluation filters change the test slice and matrix method. Expand any failure to replay it. The browser runs the trained weights locally and sends no messages to a server.
+
+For GitHub Pages, put index.html, app.js, style.css, model.js, report.txt and the rest of the extracted project at the root of the published branch. Keep the results folder intact. Upload the files themselves, not the ZIP or an enclosing folder. The page uses relative paths.
+
 ## Reproduce the experiment
 
 Extract the ZIP and open a terminal in the folder containing this file. Tested with Python 3.12.16. Package installation needs internet unless the dependencies are cached. Training requires no external data, API or GPU.
@@ -13,6 +19,8 @@ python -m pip install -r requirements.txt
 python run.py
 python run.py "samajh nahi aa raha"
 ~~~
+
+Training also exports model.js with the fitted vocabulary, IDF, coefficients, intercepts, threshold and dashboard data. Optional verification with Node.js using **node check.cjs** compares JavaScript decisions and scores with the Python test outputs. All 84 decisions matched within a score tolerance of 0.000001.
 
 The last command retrains and prints REVIEW for the example. The script regenerates all seven CSV reports in [results](results/). To rebuild the included reviews.csv from originals.txt and the spelling dictionary, run python generate.py before training. The report below describes the included dataset and settings.
 
@@ -61,7 +69,7 @@ Accuracy for the baseline and unrestricted model counts every text. Coverage is 
 | Alternate | 28 | 25.00% | 75.00% | 46.43% | 12/13 (92.31%) | 15 |
 | Noisy | 28 | 25.00% | 57.14% | 39.29% | 9/11 (81.82%) | 17 |
 
-The combined spelling result hides a 10.72 percentage point drop from originals to heavy noise using the displayed values. Abstention intercepted 23 of 28 wrong predictions, but also referred 23 correct ones. Only 33/84 texts were correctly routed without help. Unrestricted macro F1 was 0.661 versus 0.100 for the baseline.
+The combined spelling result hides a 10.71 percentage point drop from originals to heavy noise (three fewer correct decisions out of 28). Abstention intercepted 23 of 28 wrong predictions, but also referred 23 correct ones. Only 33/84 texts were correctly routed without help. Unrestricted macro F1 was 0.661 versus 0.100 for the baseline.
 
 ### Per-class results and confusion matrix
 
